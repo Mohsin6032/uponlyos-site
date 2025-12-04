@@ -1,6 +1,9 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="630" fill="#0D1B2A"/>
-  <text x="80" y="280" font-family="Inter, Arial" font-size="96" font-weight="800" fill="#FFFFFF">UponlyOS</text>
-  <text x="80" y="370" font-family="Inter, Arial" font-size="42" fill="#1FB9A0">Healthcare AI Governance in 30 Days</text>
-  <rect x="1080" y="40" width="50" height="50" rx="8" fill="#FDBE2E"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1824"/><stop offset="1" stop-color="#102537"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<g font-family="Inter,Segoe UI,Arial" fill="#eaf2f8">
+<text x="72" y="200" font-size="64" fill="#18c4a5" font-weight="800">UponlyOS</text>
+<text x="72" y="270" font-size="40" opacity=".95">Healthcare AI governance. Done in days.</text>
+<rect x="72" y="310" width="520" height="6" rx="3" fill="#ffb81c"/>
+<text x="72" y="380" font-size="28" fill="#9fb3c8">Standards‑aligned policies • Audit‑ready evidence • Risk controls.</text>
+</g></svg>

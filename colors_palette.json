@@ -1,9 +1,9 @@
 {
-  "midnight": "#0D1B2A",
-  "blue": "#1678C2",
-  "teal": "#1FB9A0",
-  "gray1": "#F5F7F9",
-  "gray2": "#CDD7E0",
-  "yellow": "#FDBE2E",
-  "white": "#FFFFFF"
+  "brand": "#18c4a5",
+  "accent": "#ffb81c",
+  "background": "#0b1824",
+  "surface": "#111f2c",
+  "text": "#eaf2f8",
+  "muted": "#9fb3c8",
+  "border": "#203445"
 }
