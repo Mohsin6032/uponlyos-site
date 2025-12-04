@@ -1,0 +1,42 @@
+
+:root{
+  --midnight:#0D1B2A;
+  --blue:#1678C2;
+  --teal:#1FB9A0;
+  --gray1:#F5F7F9;
+  --gray2:#CDD7E0;
+  --yellow:#FDBE2E;
+  --white:#FFFFFF;
+  --radius:16px; --shadow:0 10px 30px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#122133;background:var(--gray1)}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;background:var(--white);border-bottom:1px solid var(--gray2);z-index:10}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav .left{display:flex;gap:12px;align-items:center}
+.nav .logo{height:28px}
+.nav .links{display:flex;gap:18px;align-items:center}
+.btn{display:inline-block;background:var(--blue);color:white;padding:12px 18px;border-radius:12px;font-weight:700;box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--blue);border:1px solid var(--blue)}
+.hero{background:var(--midnight);color:var(--white);padding:100px 0}
+.hero h1{font-size:48px;line-height:1.12;margin:0 0 10px}
+.hero p{font-size:20px;opacity:.92;max-width:760px;margin:0 0 22px}
+.section{padding:70px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--gray2);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.badge{display:inline-block;background:var(--teal);color:white;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.3px}
+.banner{background:linear-gradient(90deg,var(--blue),var(--teal));color:white;border-radius:18px;padding:26px;box-shadow:var(--shadow)}
+.footer{background:var(--midnight);color:white;padding:40px 0;margin-top:60px}
+.footer a{color:#cfe7ff}
+.table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--gray2);border-radius:12px;overflow:hidden;background:var(--white)}
+.table th,.table td{padding:14px 16px;border-bottom:1px solid var(--gray2)}
+.table th{background:#f1f5f9;text-align:left}
+input,textarea,select{width:100%;padding:12px;border:1px solid var(--gray2);border-radius:12px}
+@media (max-width:900px){
+  .grid-3{grid-template-columns:1fr}
+  .hero h1{font-size:36px}
+  .nav .links{display:none}
+}
